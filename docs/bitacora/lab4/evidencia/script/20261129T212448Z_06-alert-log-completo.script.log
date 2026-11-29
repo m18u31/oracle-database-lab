@@ -1,0 +1,500 @@
+System parameters with non-default values:
+  processes                = 200
+  nls_language             = "AMERICAN"
+  nls_territory            = "AMERICA"
+  sga_target               = 1536M
+  control_files            = "/opt/oracle/oradata/FREE/control01.ctl"
+  control_files            = "/opt/oracle/oradata/FREE/control02.ctl"
+  db_block_size            = 8192
+  compatible               = "23.6.0"
+  _instance_recovery_bloom_filter_size= 1048576
+  undo_tablespace          = "UNDOTBS1"
+  fast_start_parallel_rollback= "FALSE"
+  remote_login_passwordfile= "EXCLUSIVE"
+  dispatchers              = "(PROTOCOL=TCP) (SERVICE=FREEXDB)"
+  local_listener           = ""
+  db_name                  = "FREE"
+  open_cursors             = 300
+  pga_aggregate_target     = 512M
+  diagnostic_dest          = "/opt/oracle"
+  enable_pluggable_database= TRUE
+2026-07-05T22:02:43.005307+00:00
+Oracle instance running with ODM in SGA: Oracle File Server ODM Library, Version: 1.0 
+Oracle instance running with ODM in SGA: FSDirect ODM Library Version 1.0 
+Oracle instance running with ODM in SGA: Object Store ODM Library Version 8.0 
+Broadcast on commit is enabled and is using Message mode.
+2026-07-05T22:02:45.302266+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_vktm_2366.trc  (incident=6449) (PDBNAME=CDB$ROOT):
+ORA-00800: soft external error, arguments: [Set Priority Failed], [VKTM], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+Incident details in: /opt/oracle/diag/rdbms/free/FREE/incident/incdir_6449/FREE_vktm_2366_i6449.trc
+--ATTENTION--
+The priority of process VKTM cannot be elevated.
+
+Failed to elevate VKTM's priority from 0 to 1, policy 5
+Error : Category(-2), Opname(skgdism_send), Loc(sp.c:setpr:0), ErrMsg(Operation not permitted) Dism(128)
+NMON services are only available for Exadata and OCI. Not running on proper platform, disable NMON services.
+Using default pga_aggregate_limit of 2048 MB
+2026-07-05T22:02:46.796715+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_lgwr_2406.trc  (incident=6569) (PDBNAME=CDB$ROOT):
+ORA-00800: soft external error, arguments: [Set Priority Failed], [LGWR], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+Incident details in: /opt/oracle/diag/rdbms/free/FREE/incident/incdir_6569/FREE_lgwr_2406_i6569.trc
+--ATTENTION--
+The priority of process LGWR cannot be elevated.
+
+Failed to elevate LGWR's priority from 0 to 1, policy 5
+Error : Category(-2), Opname(skgdism_send), Loc(sp.c:setpr:0), ErrMsg(Operation not permitted) Dism(128)
+2026-07-05T22:02:48.269734+00:00
+starting up 1 dispatcher(s) for network address '(ADDRESS=(PARTIAL=YES)(PROTOCOL=TCP))'...
+starting up 1 shared server(s) ...
+WALLET_ROOT location is not configured.
+ORACLE_BASE from environment = /opt/oracle
+PMEM FILESTORE feature is only available in Oracle Database Enterprise Edition.
+2026-07-05T22:02:48.631825+00:00
+ALTER DATABASE   MOUNT
+Control File SGA cache allocated 8388608 bytes. 
+	Address           : 0x792d7f60
+	Number of buckets : 128
+	Number of pools   : 4
+	Number of buffers : 512
+	Block size        : 16384
+	Version           : 0
+	Stat              : 
+(
+0x0000000000000080 (USESEQLIST)
+, 0x0000000000000002 (ACTIVE)
+, 0x0000000000000001 (CREATE)
+)
+	Trace level-10325 : 
+(0x0000000000000000)
+2026-07-05T22:02:48.706278+00:00
+.... (PID:2499): RT_PMODE: PRIMARY            mounting with mode MAXIMUM PERFORMANCE  level NO PROTECTION  [krsj.c:4563]
+2026-07-05T22:02:48.757537+00:00
+Successful mount of redo thread 1, with mount id 1509904712
+2026-07-05T22:02:48.759144+00:00
+Database mounted in Exclusive Mode
+Lost write protection mode set to "auto"
+Database name: FREE
+Database unique name: FREE
+Database id: 1509902213
+Completed: ALTER DATABASE   MOUNT
+ALTER DATABASE ARCHIVELOG
+Completed: ALTER DATABASE ARCHIVELOG
+ALTER DATABASE FORCE LOGGING
+ALTER DATABASE FORCE LOGGING command is waiting for existing direct writes to finish. This may take a long time.
+Completed: ALTER DATABASE FORCE LOGGING
+ALTER DATABASE OPEN
+*** 2026-07-05T22:02:49.057984+00:00
+Crash Recovery excluding pdb 2 which was cleanly closed.
+*** 2026-07-05T22:02:49.060555+00:00
+Crash Recovery excluding pdb 3 which was cleanly closed.
+2026-07-05T22:02:49.117994+00:00
+Redo log for group 1, sequence 1 is not located on DAX storage
+Thread 1 opened at log sequence 1
+  Current log# 1 seq# 1 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+Successful open of redo thread 1
+MTTR advisory is disabled because FAST_START_MTTR_TARGET is not set
+2026-07-05T22:02:49.187745+00:00
+Stopping change tracking
+replication_dependency_tracking turned off (no async multimaster replication found)
+2026-07-05T22:02:50.231061+00:00
+Opening with Resource Manager plan: DEFAULT_CDB_PLAN 
+CLID: P
+PDB$SEED(2):Autotune of undo retention is turned on. 
+PDB$SEED(2):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+FREEPDB1(3):Autotune of undo retention is turned on. 
+2026-07-05T22:02:52.546495+00:00
+FREEPDB1(3):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+Completed: Pluggable database FREEPDB1 opened read write 
+Completed: ALTER DATABASE OPEN
+2026-07-05T22:02:54.442166+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_j002_2759.trc:
+ORA-07427: spstp: cannot change directory to dbs.
+ORA-27300: OS system dependent operation:chdir() failed with status: 2
+ORA-27301: OS failure message: No such file or directory
+ORA-27302: failure occurred at: spstp:9
+ORA-27303: additional information: error returned by chdir() is 2
+2026-11-29T21:09:59.886010+00:00
+Adjusting the default value of parameter "parallel_max_servers" from 0 to 1.
+Starting ORACLE instance (normal) (OS id: 39)
+2026-11-29T21:09:59.906981+00:00
+****************************************************
+ Sys-V shared memory will be used for creating SGA 
+ ****************************************************
+2026-11-29T21:09:59.907725+00:00
+**********************************************************************
+2026-11-29T21:09:59.907773+00:00
+Dump of system resources acquired for SHARED GLOBAL AREA (SGA) 
+
+2026-11-29T21:09:59.907845+00:00
+ Per process system memlock (soft) limit = UNLIMITED
+2026-11-29T21:09:59.907888+00:00
+ Expected per process system memlock (soft) limit to lock
+ instance MAX SHARED GLOBAL AREA (SGA) into memory: 1532M
+2026-11-29T21:09:59.907969+00:00
+ Available system pagesizes:
+  4K, 2048K 
+2026-11-29T21:09:59.908050+00:00
+ Supported system pagesize(s):
+2026-11-29T21:09:59.908091+00:00
+  PAGESIZE  AVAILABLE_PAGES  EXPECTED_PAGES  ALLOCATED_PAGES  ERROR(s)
+2026-11-29T21:09:59.908154+00:00
+        4K       Configured               5           391460        NONE
+2026-11-29T21:09:59.908226+00:00
+     2048K                0             766                0        NONE
+2026-11-29T21:09:59.908269+00:00
+RECOMMENDATION:
+2026-11-29T21:09:59.908311+00:00
+ 1. For optimal performance, configure system with expected number 
+ of pages for every supported system pagesize prior to the next 
+ instance restart operation.
+2026-11-29T21:09:59.908436+00:00
+**********************************************************************
+Using an SGA granule size of 16MB
+Memory protection keys NOT enabled.
+Hugetlbfs Dynamic SGA NOT enabled.
+LICENSE_MAX_SESSION = 0
+LICENSE_SESSIONS_WARNING = 0
+Using LOG_ARCHIVE_DEST_1 parameter default value as /opt/oracle/product/26ai/dbhomeFree/dbs/arch
+.... (PID:): Enable RFS client   [kcrlc.c:611]
+Autotune of undo retention is turned on. 
+Log buffer boundaries=(0xd0000000, 0xd0452000)
+IMODE=BR
+ILAT =35
+NOTE: Using default ASM root directory ASM
+Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free
+Version 23.26.3.0.0.
+ORACLE_HOME:    /opt/oracle/product/26ai/dbhomeFree
+System name:	Linux
+Node name:	d6e67dee6d68
+Release:	6.18.58.1-microsoft-standard-WSL2
+Version:	#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+Machine:	x86_64
+Using parameter settings in server-side spfile /opt/oracle/product/26ai/dbhomeFree/dbs/spfileFREE.ora
+System parameters with non-default values:
+  processes                = 200
+  nls_language             = "AMERICAN"
+  nls_territory            = "AMERICA"
+  sga_target               = 1536M
+  control_files            = "/opt/oracle/oradata/FREE/control01.ctl"
+  control_files            = "/opt/oracle/oradata/FREE/control02.ctl"
+  db_block_size            = 8192
+  compatible               = "23.6.0"
+  _instance_recovery_bloom_filter_size= 1048576
+  undo_tablespace          = "UNDOTBS1"
+  fast_start_parallel_rollback= "FALSE"
+  remote_login_passwordfile= "EXCLUSIVE"
+  dispatchers              = "(PROTOCOL=TCP) (SERVICE=FREEXDB)"
+  local_listener           = ""
+  db_name                  = "FREE"
+  open_cursors             = 300
+  pga_aggregate_target     = 512M
+  diagnostic_dest          = "/opt/oracle"
+  enable_pluggable_database= TRUE
+2026-11-29T21:10:00.430762+00:00
+Oracle instance running with ODM in SGA: Oracle File Server ODM Library, Version: 1.0 
+Oracle instance running with ODM in SGA: FSDirect ODM Library Version 1.0 
+Oracle instance running with ODM in SGA: Object Store ODM Library Version 8.0 
+Broadcast on commit is enabled and is using Message mode.
+2026-11-29T21:10:01.199536+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_vktm_54.trc  (incident=8051) (PDBNAME=CDB$ROOT):
+ORA-00800: soft external error, arguments: [Set Priority Failed], [VKTM], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+Incident details in: /opt/oracle/diag/rdbms/free/FREE/incident/incdir_8051/FREE_vktm_54_i8051.trc
+--ATTENTION--
+The priority of process VKTM cannot be elevated.
+
+Failed to elevate VKTM's priority from 0 to 1, policy 5
+Error : Category(-2), Opname(skgdism_send), Loc(sp.c:setpr:0), ErrMsg(Operation not permitted) Dism(128)
+NMON services are only available for Exadata and OCI. Not running on proper platform, disable NMON services.
+Using default pga_aggregate_limit of 2048 MB
+2026-11-29T21:10:01.390020+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_lgwr_92.trc  (incident=8171) (PDBNAME=CDB$ROOT):
+ORA-00800: soft external error, arguments: [Set Priority Failed], [LGWR], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+Incident details in: /opt/oracle/diag/rdbms/free/FREE/incident/incdir_8171/FREE_lgwr_92_i8171.trc
+--ATTENTION--
+The priority of process LGWR cannot be elevated.
+
+Failed to elevate LGWR's priority from 0 to 1, policy 5
+Error : Category(-2), Opname(skgdism_send), Loc(sp.c:setpr:0), ErrMsg(Operation not permitted) Dism(128)
+2026-11-29T21:10:01.697850+00:00
+starting up 1 dispatcher(s) for network address '(ADDRESS=(PARTIAL=YES)(PROTOCOL=TCP))'...
+starting up 1 shared server(s) ...
+WALLET_ROOT location is not configured.
+ORACLE_BASE from environment = /opt/oracle
+PMEM FILESTORE feature is only available in Oracle Database Enterprise Edition.
+2026-11-29T21:10:02.007243+00:00
+ALTER DATABASE   MOUNT
+Control File SGA cache allocated 8388608 bytes. 
+	Address           : 0x94fc6c18
+	Number of buckets : 128
+	Number of pools   : 4
+	Number of buffers : 512
+	Block size        : 16384
+	Version           : 0
+	Stat              : 
+(
+0x0000000000000080 (USESEQLIST)
+, 0x0000000000000002 (ACTIVE)
+, 0x0000000000000001 (CREATE)
+)
+	Trace level-10325 : 
+(0x0000000000000000)
+2026-11-29T21:10:02.088116+00:00
+.... (PID:187): RT_PMODE: PRIMARY            mounting with mode MAXIMUM PERFORMANCE  level NO PROTECTION  [krsj.c:4563]
+2026-11-29T21:10:02.108622+00:00
+Successful mount of redo thread 1, with mount id 1522694634
+2026-11-29T21:10:02.108966+00:00
+Database mounted in Exclusive Mode
+Lost write protection mode set to "auto"
+Database name: FREE
+Database unique name: FREE
+Database id: 1509902213
+Completed: ALTER DATABASE   MOUNT
+ALTER DATABASE OPEN
+*** 2026-11-29T21:10:02.179336+00:00
+Crash Recovery excluding pdb 2 which was cleanly closed.
+*** 2026-11-29T21:10:02.179496+00:00
+Crash Recovery excluding pdb 3 which was cleanly closed.
+2026-11-29T21:10:02.192986+00:00
+Redo log for group 1, sequence 55 is not located on DAX storage
+Thread 1 opened at log sequence 55
+  Current log# 1 seq# 55 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+Successful open of redo thread 1
+MTTR advisory is disabled because FAST_START_MTTR_TARGET is not set
+2026-11-29T21:10:02.215846+00:00
+Stopping change tracking
+2026-11-29T21:10:03.019717+00:00
+replication_dependency_tracking turned off (no async multimaster replication found)
+2026-11-29T21:10:03.291804+00:00
+Opening with Resource Manager plan: DEFAULT_CDB_PLAN 
+CLID: P
+PDB$SEED(2):Autotune of undo retention is turned on. 
+PDB$SEED(2):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+FREEPDB1(3):Autotune of undo retention is turned on. 
+2026-11-29T21:10:04.740891+00:00
+FREEPDB1(3):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+Completed: Pluggable database FREEPDB1 opened read write 
+Completed: ALTER DATABASE OPEN
+2026-11-29T21:10:05.639979+00:00
+===========================================================
+Dumping current patch information
+===========================================================
+No patches have been applied
+===========================================================
+2026-11-29T21:21:37.010365+00:00
+FREEPDB1(3):TABLE SYS.WRI$_OPTSTAT_HISTHEAD_HISTORY: ADDED INTERVAL PARTITION SYS_P1196 (46354) VALUES LESS THAN (TO_DATE(' 2026-11-30 00:00:00', 'SYYYY-MM-DD HH24:MI:SS', 'NLS_CALENDAR=GREGORIAN'))
+2026-11-29T21:21:37.416686+00:00
+Thread 1 advanced to log sequence 56 (LGWR switch),  current SCN: 8522786
+  Current log# 2 seq# 56 mem# 0: /opt/oracle/oradata/FREE/redo02.log
+2026-11-29T21:21:37.867661+00:00
+ARC2 (PID:197): Archived Log entry 55 added for B-1237845575.T-1.S-55 LOS:0x0000000000813cba NXS:0x0000000000820c21 NAB:394395 ID 0x5a003b85 LAD:1 [krse.c:4896]
+2026-11-29T21:24:21.182884+00:00
+Shutting down ORACLE instance (immediate) (OS id: 1396)
+Shutdown is initiated by sqlplus@d6e67dee6d68 (TNS V1-V3).
+Stopping background process SMCO.
+Shutting down instance: further logons disabled
+2026-11-29T21:24:22.723506+00:00
+Stopping background process CJQ0
+2026-11-29T21:24:22.851604+00:00
+Stopping background process MMNL.
+2026-11-29T21:24:22.853103+00:00
+Process termination requested for pid 573 (db_q005_FREE) [source = rdbms], [info = 2] [request issued by pid: 563, uid: 54321]
+Stopping background process MMON.
+alter pluggable database all close immediate
+2026-11-29T21:24:23.074573+00:00
+FREEPDB1(3):JIT: pid 1396 requesting stop
+2026-11-29T21:24:23.079557+00:00
+FREEPDB1(3):Stopped service freepdb1
+Completed: Pluggable database FREEPDB1 closed services=None
+Completed: alter pluggable database all close immediate
+PDB$SEED(2):JIT: pid 1396 requesting stop
+License high water mark = 5
+
+Data Pump shutdown in progress
+2026-11-29T21:24:23.359032+00:00
+Process termination requested for pid 1366 (PPA7) [source = rdbms], [info = 2] [request issued by pid: 1396, uid: 54321]
+2026-11-29T21:24:24.349253+00:00
+ALTER DATABASE CLOSE NORMAL
+alter pluggable database all close immediate
+Completed: alter pluggable database all close immediate
+alter pluggable database all close immediate
+Completed: alter pluggable database all close immediate
+2026-11-29T21:24:24.413402+00:00
+Stopping change tracking
+2026-11-29T21:24:25.480362+00:00
+Thread 1 closed at log sequence 56
+Successful close of redo thread 1
+2026-11-29T21:24:25.535425+00:00
+Completed: ALTER DATABASE CLOSE NORMAL
+ALTER DATABASE DISMOUNT
+Completed: ALTER DATABASE DISMOUNT
+2026-11-29T21:24:25.582192+00:00
+JIT: pid 1396 requesting stop
+JIT: pid 1396 requesting stop
+2026-11-29T21:24:26.292482+00:00
+Instance shutdown complete (OS id: 1396)
+2026-11-29T21:24:26.408959+00:00
+Adjusting the default value of parameter "parallel_max_servers" from 0 to 1.
+Starting ORACLE instance (normal) (OS id: 1422)
+2026-11-29T21:24:26.422418+00:00
+****************************************************
+ Sys-V shared memory will be used for creating SGA 
+ ****************************************************
+2026-11-29T21:24:26.422976+00:00
+**********************************************************************
+2026-11-29T21:24:26.423017+00:00
+Dump of system resources acquired for SHARED GLOBAL AREA (SGA) 
+
+2026-11-29T21:24:26.423087+00:00
+ Per process system memlock (soft) limit = UNLIMITED
+2026-11-29T21:24:26.423127+00:00
+ Expected per process system memlock (soft) limit to lock
+ instance MAX SHARED GLOBAL AREA (SGA) into memory: 1532M
+2026-11-29T21:24:26.423200+00:00
+ Available system pagesizes:
+  4K, 2048K 
+2026-11-29T21:24:26.423272+00:00
+ Supported system pagesize(s):
+2026-11-29T21:24:26.423310+00:00
+  PAGESIZE  AVAILABLE_PAGES  EXPECTED_PAGES  ALLOCATED_PAGES  ERROR(s)
+2026-11-29T21:24:26.423348+00:00
+        4K       Configured               5           391460        NONE
+2026-11-29T21:24:26.423412+00:00
+     2048K                0             766                0        NONE
+2026-11-29T21:24:26.423466+00:00
+RECOMMENDATION:
+2026-11-29T21:24:26.423508+00:00
+ 1. For optimal performance, configure system with expected number 
+ of pages for every supported system pagesize prior to the next 
+ instance restart operation.
+2026-11-29T21:24:26.423616+00:00
+**********************************************************************
+Using an SGA granule size of 16MB
+Memory protection keys NOT enabled.
+Hugetlbfs Dynamic SGA NOT enabled.
+LICENSE_MAX_SESSION = 0
+LICENSE_SESSIONS_WARNING = 0
+Using LOG_ARCHIVE_DEST_1 parameter default value as /opt/oracle/product/26ai/dbhomeFree/dbs/arch
+.... (PID:): Enable RFS client   [kcrlc.c:611]
+Autotune of undo retention is turned on. 
+Log buffer boundaries=(0xd0000000, 0xd0452000)
+IMODE=BR
+ILAT =35
+NOTE: Using default ASM root directory ASM
+Oracle AI Database 26ai Free Release 23.26.3.0.0 - Develop, Learn, and Run for Free
+Version 23.26.3.0.0.
+ORACLE_HOME:    /opt/oracle/product/26ai/dbhomeFree
+System name:	Linux
+Node name:	d6e67dee6d68
+Release:	6.18.58.1-microsoft-standard-WSL2
+Version:	#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+Machine:	x86_64
+Using parameter settings in server-side spfile /opt/oracle/product/26ai/dbhomeFree/dbs/spfileFREE.ora
+System parameters with non-default values:
+  processes                = 200
+  nls_language             = "AMERICAN"
+  nls_territory            = "AMERICA"
+  sga_target               = 1536M
+  control_files            = "/opt/oracle/oradata/FREE/control01.ctl"
+  control_files            = "/opt/oracle/oradata/FREE/control02.ctl"
+  db_block_size            = 8192
+  compatible               = "23.6.0"
+  _instance_recovery_bloom_filter_size= 1048576
+  undo_tablespace          = "UNDOTBS1"
+  fast_start_parallel_rollback= "FALSE"
+  remote_login_passwordfile= "EXCLUSIVE"
+  dispatchers              = "(PROTOCOL=TCP) (SERVICE=FREEXDB)"
+  local_listener           = ""
+  db_name                  = "FREE"
+  open_cursors             = 300
+  pga_aggregate_target     = 512M
+  diagnostic_dest          = "/opt/oracle"
+  enable_pluggable_database= TRUE
+2026-11-29T21:24:26.662369+00:00
+Oracle instance running with ODM in SGA: Oracle File Server ODM Library, Version: 1.0 
+Oracle instance running with ODM in SGA: FSDirect ODM Library Version 1.0 
+Oracle instance running with ODM in SGA: Object Store ODM Library Version 8.0 
+Broadcast on commit is enabled and is using Message mode.
+2026-11-29T21:24:26.824177+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_vktm_1447.trc  (incident=9653) (PDBNAME=CDB$ROOT):
+ORA-00800: soft external error, arguments: [Set Priority Failed], [VKTM], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+Incident details in: /opt/oracle/diag/rdbms/free/FREE/incident/incdir_9653/FREE_vktm_1447_i9653.trc
+--ATTENTION--
+The priority of process VKTM cannot be elevated.
+
+Failed to elevate VKTM's priority from 0 to 1, policy 5
+Error : Category(-2), Opname(skgdism_send), Loc(sp.c:setpr:0), ErrMsg(Operation not permitted) Dism(128)
+NMON services are only available for Exadata and OCI. Not running on proper platform, disable NMON services.
+Using default pga_aggregate_limit of 2048 MB
+2026-11-29T21:24:27.113593+00:00
+Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_lgwr_1487.trc  (incident=9773) (PDBNAME=CDB$ROOT):
+ORA-00800: soft external error, arguments: [Set Priority Failed], [LGWR], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+Incident details in: /opt/oracle/diag/rdbms/free/FREE/incident/incdir_9773/FREE_lgwr_1487_i9773.trc
+--ATTENTION--
+The priority of process LGWR cannot be elevated.
+
+Failed to elevate LGWR's priority from 0 to 1, policy 5
+Error : Category(-2), Opname(skgdism_send), Loc(sp.c:setpr:0), ErrMsg(Operation not permitted) Dism(128)
+2026-11-29T21:24:27.402536+00:00
+starting up 1 dispatcher(s) for network address '(ADDRESS=(PARTIAL=YES)(PROTOCOL=TCP))'...
+starting up 1 shared server(s) ...
+WALLET_ROOT location is not configured.
+ORACLE_BASE from environment = /opt/oracle
+PMEM FILESTORE feature is only available in Oracle Database Enterprise Edition.
+2026-11-29T21:24:27.687382+00:00
+ALTER DATABASE MOUNT
+Control File SGA cache allocated 8388608 bytes. 
+	Address           : 0x94fc7a30
+	Number of buckets : 128
+	Number of pools   : 4
+	Number of buffers : 512
+	Block size        : 16384
+	Version           : 0
+	Stat              : 
+(
+0x0000000000000080 (USESEQLIST)
+, 0x0000000000000002 (ACTIVE)
+, 0x0000000000000001 (CREATE)
+)
+	Trace level-10325 : 
+(0x0000000000000000)
+2026-11-29T21:24:28.792707+00:00
+.... (PID:1580): RT_PMODE: PRIMARY            mounting with mode MAXIMUM PERFORMANCE  level NO PROTECTION  [krsj.c:4563]
+2026-11-29T21:24:28.828951+00:00
+Successful mount of redo thread 1, with mount id 1522728267
+2026-11-29T21:24:28.829708+00:00
+Database mounted in Exclusive Mode
+Lost write protection mode set to "auto"
+Database name: FREE
+Database unique name: FREE
+Database id: 1509902213
+Completed: ALTER DATABASE MOUNT
+ALTER DATABASE OPEN
+*** 2026-11-29T21:24:31.021663+00:00
+Crash Recovery excluding pdb 2 which was cleanly closed.
+*** 2026-11-29T21:24:31.021830+00:00
+Crash Recovery excluding pdb 3 which was cleanly closed.
+2026-11-29T21:24:31.036172+00:00
+Redo log for group 2, sequence 56 is not located on DAX storage
+Thread 1 opened at log sequence 56
+  Current log# 2 seq# 56 mem# 0: /opt/oracle/oradata/FREE/redo02.log
+Successful open of redo thread 1
+MTTR advisory is disabled because FAST_START_MTTR_TARGET is not set
+2026-11-29T21:24:31.052315+00:00
+Stopping change tracking
+2026-11-29T21:24:32.083396+00:00
+replication_dependency_tracking turned off (no async multimaster replication found)
+Opening with Resource Manager plan: DEFAULT_CDB_PLAN 
+CLID: P
+PDB$SEED(2):Autotune of undo retention is turned on. 
+PDB$SEED(2):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+FREEPDB1(3):Autotune of undo retention is turned on. 
+2026-11-29T21:24:34.313370+00:00
+FREEPDB1(3):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+Completed: Pluggable database FREEPDB1 opened read write 
+Completed: ALTER DATABASE OPEN
+2026-11-29T21:24:35.584279+00:00
+===========================================================
+Dumping current patch information
+===========================================================
+No patches have been applied
+===========================================================
