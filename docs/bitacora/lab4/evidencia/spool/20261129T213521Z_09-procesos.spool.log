@@ -1,0 +1,57 @@
+SQL Format Cleared
+
+== 1. Cuántos procesos tiene la instancia y de qué tipo ==
+
+TIPO        PROCESOS_ORACLE PROCESOS_LINUX
+----------- --------------- --------------
+background               87             54
+servidor                  7              7
+(si procesos_oracle > procesos_linux: algunos procesos Oracle son HILOS dentro de un mismo proceso Linux, p. ej. SCMN)
+
+== 2. Los procesos obligatorios y los que verás en el examen (v$bgprocess + v$process) ==
+
+PNAME  SPID     DESCRIPTION                                     
+------ -------- ------------------------------------------------
+PMON   1435     process cleanup                                 
+LREG   1509     Listener Registration                           
+SMON   1493     System Monitor Process                          
+DBW0   1485     db writer process 0                             
+LGWR   1487     Redo etc.                                       
+CKPT   1491     checkpoint                                      
+MMON   1515     Manageability Monitor Process                   
+MMNL   1517     Manageability Monitor Process 2                 
+RECO   1497     distributed recovery                            
+ARC0   1586     Archival Process 0                              
+CJQ0   1806     Job Queue Coordinator                           
+CLMN   1439     process cleanup                                 
+DIA0   1481     diagnosibility process 0                        
+DIAG   1465     diagnosibility process                          
+MMAN   1457     Memory Manager                                  
+PMAN   1479     process manager                                 
+PSP0   1443     process spawner 0                               
+VKTM   1447     Virtual Keeper of TiMe process                  
+
+== 3. ¿Hay archivador (ARCn)? En NOARCHIVELOG no debería aparecer ==
+
+PROCESOS_ARCN
+-------------
+            4
+
+== 4. Mi sesión y el proceso servidor que la atiende (arquitectura de servidor dedicado) ==
+
+       SID    SERIAL# USERNAME     MACHINE        PROGRAM                            SPID    
+---------- ---------- ------------ -------------- ---------------------------------- --------
+        59       7501 C##OPS_RO    LAPTOP-EQ9GGR0 SQLcl                              2521    
+                                   A                                                         
+
+
+== 5. Todas las sesiones de usuario ahora mismo ==
+
+       SID USERNAME     STATUS   MACHINE        PROGRAM                            SPID    
+---------- ------------ -------- -------------- ---------------------------------- --------
+        17              ACTIVE   d6e67dee6d68   oracle@d6e67dee6d68 (J001)         2450    
+        54              ACTIVE   d6e67dee6d68   oracle@d6e67dee6d68 (J002)         2452    
+        59 C##OPS_RO    ACTIVE   LAPTOP-EQ9GGR0 SQLcl                              2521    
+                                 A                                                         
+
+       215              ACTIVE   d6e67dee6d68   oracle@d6e67dee6d68 (J000)         2448    
