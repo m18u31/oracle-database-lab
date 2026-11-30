@@ -1,0 +1,28 @@
+
+FECHA		    MESSAGE_TEXT
+------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2026-11-29 21:10:01 Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_vktm_54.trc  (incident=8051) (PDBNAME=CDB$ROOT):
+		    ORA-00800: soft external error, arguments: [Set Priority Failed], [VKTM], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+
+2026-11-29 21:10:01 Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_lgwr_92.trc  (incident=8171) (PDBNAME=CDB$ROOT):
+		    ORA-00800: soft external error, arguments: [Set Priority Failed], [LGWR], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+
+2026-11-29 21:24:26 Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_vktm_1447.trc  (incident=9653) (PDBNAME=CDB$ROOT):
+		    ORA-00800: soft external error, arguments: [Set Priority Failed], [VKTM], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+
+2026-11-29 21:24:27 Errors in file /opt/oracle/diag/rdbms/free/FREE/trace/FREE_lgwr_1487.trc  (incident=9773) (PDBNAME=CDB$ROOT):
+		    ORA-00800: soft external error, arguments: [Set Priority Failed], [LGWR], [Check traces and OS configuration], [Check Oracle document and MOS notes], []
+
+2026-11-29 21:38:34 ORA-65025 signalled during: DROP PLUGGABLE DATABASE pdb_lab4 INCLUDING DATAFILES...
+2026-11-30 15:43:32 ORA-959 signalled during: DROP TABLESPACE IF EXISTS tbs_lab4 INCLUDING CONTENTS AND DATAFILES...
+
+NAME
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+/opt/oracle/oradata/FREE/control01.ctl
+/opt/oracle/oradata/FREE/control02.ctl
+
+    GROUP#   MIEMBROS
+---------- ----------
+	 1	    1
+	 2	    1
+	 3	    1
