@@ -1,0 +1,17 @@
+Estimacion previa R=36: ids 4+4+2, periodo 7, timestamp 11, cabecera y longitudes 8.
+
+BFR_ESTIMADO BLOQUES_ESTIMADOS
+------------ -----------------
+         202               298
+
+  NUM_ROWS AVG_ROW_LEN     BLOCKS   PCT_FREE     BFR_U3 BLOQUES_U3 SEGUNDOS_HDD
+---------- ----------- ---------- ---------- ---------- ---------- ------------
+     60000          30        370         10        242        248      .019271
+
+BLOQUES_CON_FILAS  MIN_FILAS MEDIA_FILAS  MAX_FILAS
+----------------- ---------- ----------- ----------
+              301        159      199.34        210
+
+BLOQUES_ASIGNADOS    EXTENTS
+----------------- ----------
+              384         18

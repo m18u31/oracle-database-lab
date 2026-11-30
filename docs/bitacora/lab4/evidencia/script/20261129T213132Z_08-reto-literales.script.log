@@ -1,0 +1,4 @@
+
+FIRMA		       TEXTOS_DISTINTOS CURSORES_HIJOS EJECUCIONES KB_SHARED_POOL EJEMPLO
+---------------------- ---------------- -------------- ----------- -------------- -----------------------------------------------------------------------------------------------
+1863221789280198928		   1000 	  1000	      1000	    38845 SELECT /* lab4_literal */ COUNT(*) FROM admin_academia.aca_estudiantes WHERE estudiante_id = 1

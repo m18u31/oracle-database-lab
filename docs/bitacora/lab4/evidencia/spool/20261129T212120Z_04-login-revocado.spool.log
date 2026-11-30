@@ -1,0 +1,6 @@
+Prueba de acceso de ADMIN_ACADEMIA con la credencial antigua: RECHAZADA (ORA-01017).
+ERROR:
+ORA-01017: invalid credential or not authorized; logon denied
+Help: https://docs.oracle.com/error-help/db/ora-01017/
+
+

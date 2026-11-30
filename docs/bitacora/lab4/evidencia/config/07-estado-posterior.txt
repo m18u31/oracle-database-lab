@@ -1,0 +1,9 @@
+MEM|db_files|200
+MEM|memory_size|0
+MEM|open_cursors|300
+MEM|processes|200
+SP|*|db_files|NULL|FALSE
+SP|*|memory_size|NULL|FALSE
+SP|*|open_cursors|300|TRUE
+SP|*|processes|200|TRUE
+PDB|open_cursors|300|FALSE
