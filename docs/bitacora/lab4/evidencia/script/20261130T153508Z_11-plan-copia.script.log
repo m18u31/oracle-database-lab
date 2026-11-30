@@ -1,0 +1,63 @@
+tipo|bytes|ruta_oracle|ruta_real
+datafile|1153441792|/opt/oracle/oradata/FREE/system01.dbf|/opt/oracle/oradata/FREE/system01.dbf
+datafile|304095232|/opt/oracle/oradata/FREE/pdbseed/system01.dbf|/opt/oracle/oradata/FREE/pdbseed/system01.dbf
+datafile|1488986112|/opt/oracle/oradata/FREE/sysaux01.dbf|/opt/oracle/oradata/FREE/sysaux01.dbf
+datafile|419438592|/opt/oracle/oradata/FREE/pdbseed/sysaux01.dbf|/opt/oracle/oradata/FREE/pdbseed/sysaux01.dbf
+datafile|7348224|/opt/oracle/oradata/FREE/users01.dbf|/opt/oracle/oradata/FREE/users01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/pdbseed/undotbs01.dbf|/opt/oracle/oradata/FREE/pdbseed/undotbs01.dbf
+datafile|94380032|/opt/oracle/oradata/FREE/undotbs01.dbf|/opt/oracle/oradata/FREE/undotbs01.dbf
+datafile|346038272|/opt/oracle/oradata/FREE/FREEPDB1/system01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/system01.dbf
+datafile|1017126912|/opt/oracle/oradata/FREE/FREEPDB1/sysaux01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/sysaux01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/FREEPDB1/undotbs01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/undotbs01.dbf
+datafile|75505664|/opt/oracle/oradata/FREE/FREEPDB1/users01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/users01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/FREEPDB1/academia01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/academia01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/FREEPDB1/clinica01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/clinica01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/FREEPDB1/retail01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/retail01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/FREEPDB1/logistica01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/logistica01.dbf
+datafile|104865792|/opt/oracle/oradata/FREE/FREEPDB1/fintech01.dbf|/opt/oracle/oradata/FREE/FREEPDB1/fintech01.dbf
+control|18792448|/opt/oracle/oradata/FREE/control01.ctl|/opt/oracle/oradata/FREE/control01.ctl
+control|18792448|/opt/oracle/oradata/FREE/control02.ctl|/opt/oracle/oradata/FREE/control02.ctl
+redo|209715712|/opt/oracle/oradata/FREE/redo03.log|/opt/oracle/oradata/FREE/redo03.log
+redo|209715712|/opt/oracle/oradata/FREE/redo02.log|/opt/oracle/oradata/FREE/redo02.log
+redo|209715712|/opt/oracle/oradata/FREE/redo01.log|/opt/oracle/oradata/FREE/redo01.log
+spfile|3584|/opt/oracle/product/26ai/dbhomeFree/dbs/spfileFREE.ora|/opt/oracle/oradata/dbconfig/FREE/dbs/spfileFREE.ora
+password|2048|/opt/oracle/product/26ai/dbhomeFree/dbs/orapwFREE|/opt/oracle/oradata/dbconfig/FREE/dbs/orapwFREE
+
+datafile: 5640421376 bytes = 5379.125000 MiB
+control: 37584896 bytes = 35.843750 MiB
+redo: 629147136 bytes = 600.001465 MiB
+spfile: 3584 bytes = 0.003418 MiB
+password: 2048 bytes = 0.001953 MiB
+TOTAL_FRIO_SIN_TEMP=6307159040 bytes = 6014.975586 MiB
+MONTAJES=[{"Type":"volume","Name":"oralab-26ai-data","Source":"/var/lib/docker/volumes/oralab-26ai-data/_data","Destination":"/opt/oracle/oradata","Driver":"local","Mode":"z","RW":true,"Propagation":""}]
+
+ARCHIVADOS: comprobacion por rutas de V$ARCHIVED_LOG (no por directorio supuesto)
+184714240|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_30_1237845575.dbf
+186296320|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_31_1237845575.dbf
+194725888|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_32_1237845575.dbf
+181389824|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_33_1237845575.dbf
+198001152|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_34_1237845575.dbf
+200193536|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_35_1237845575.dbf
+184797184|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_36_1237845575.dbf
+193340416|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_37_1237845575.dbf
+192623104|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_38_1237845575.dbf
+180724224|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_39_1237845575.dbf
+188425728|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_40_1237845575.dbf
+181009920|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_41_1237845575.dbf
+182797824|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_42_1237845575.dbf
+182608384|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_43_1237845575.dbf
+180812800|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_44_1237845575.dbf
+181087232|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_45_1237845575.dbf
+182837760|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_46_1237845575.dbf
+190912512|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_47_1237845575.dbf
+182877184|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_48_1237845575.dbf
+184945664|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_49_1237845575.dbf
+186850816|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_50_1237845575.dbf
+191052288|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_51_1237845575.dbf
+193039872|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_52_1237845575.dbf
+133343744|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_53_1237845575.dbf
+190561280|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_54_1237845575.dbf
+201930240|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_55_1237845575.dbf
+182348288|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_56_1237845575.dbf
+181180928|/opt/oracle/product/26ai/dbhomeFree/dbs/arch1_57_1237845575.dbf
+ARCHIVADOS_PRESENTES=28 RUTAS_REGISTRADAS=28 BYTES_PRESENTES=5195428352 MiB=4954.747
